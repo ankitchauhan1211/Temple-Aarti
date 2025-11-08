@@ -1,4 +1,7 @@
 {
   "name": "TempleAarti",
-  "displayName": "TempleAarti"
+  "displayName": "TempleAarti",
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-1622467380115156-2196413379"
+  }
 }
